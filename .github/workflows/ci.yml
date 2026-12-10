@@ -9,8 +9,8 @@ permissions:
   contents: read
 
 jobs:
-  # Standardized org-wide required check; see FlowMatrix-AI/eng-governance for
-  # the convention. The tests run inside `ok` itself rather than in a job it
+  # Standardized org-wide required check; see the org's
+  # governance policy for the convention. The tests run inside `ok` itself rather than in a job it
   # `needs`: a required check whose dependency failed reports as skipped, and
   # GitHub counts a skipped required check as passing.
   ok:
