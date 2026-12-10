@@ -66,9 +66,9 @@ regexes = [
 # --- Rules -----------------------------------------------------------------
 #
 # Gitleaks' default set has no detector for GoHighLevel Private Integration
-# Tokens. Four sat committed in FlowMatrix-AI/rutted-buck-landing from June
+# Tokens. Four sat committed in a client site repo from June
 # 2026 through a weekly full-history sweep that reported success on every run,
-# until a manual audit found them (.github#25, eng-governance#88).
+# until a manual audit found them (.github#25).
 #
 # A PIT is a full API credential carrying whatever scopes it was issued with
 # (contacts.write, opportunities.write, …) against a specific GHL sub-account.

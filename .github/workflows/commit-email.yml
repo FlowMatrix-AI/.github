@@ -16,7 +16,7 @@ name: commit-email
 #     commit-email:
 #       uses: FlowMatrix-AI/.github/.github/workflows/commit-email.yml@main
 #
-# Standard: FlowMatrix-AI eng-governance, commit identity on public repos.
+# Standard: the org's commit-identity standard for public repos.
 
 on:
   workflow_call:
